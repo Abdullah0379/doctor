@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>অ্যাডমিন প্যানেল</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;font:16px/1.6 system-ui,'Hind Siliguri',sans-serif;background:#F5F7FA;color:#0F1B2D}
+.w{max-width:900px;margin:0 auto;padding:20px}
+h1{font-size:22px}h2{font-size:18px;margin-top:28px}
+.c{background:#fff;border:1px solid #D5DCE6;border-radius:12px;padding:14px 16px;margin-bottom:10px}
+input,textarea,select{width:100%;padding:10px;margin:4px 0 10px;border:1px solid #D5DCE6;border-radius:8px;font:inherit}
+button{padding:8px 16px;border:0;border-radius:8px;background:#12305A;color:#fff;font:inherit;cursor:pointer;margin-right:6px}
+button.d{background:#B3261E}
+small{color:#5B6B80}
+.tabs button{background:#fff;color:#12305A;border:1px solid #12305A}
+.tabs button.on{background:#12305A;color:#fff}
+</style></head><body><div class="w">
+<h1>অ্যাডমিন প্যানেল</h1>
+<div id="login" class="c"><label>পাসওয়ার্ড<input type="password" id="pw"></label><button id="go">লগইন</button> <small id="err"></small></div>
+<div id="app" hidden>
+ <div class="tabs"><button data-t="ap" class="on">অ্যাপয়েন্টমেন্ট</button><button data-t="po">ব্লগ</button><button data-t="ch">চেম্বার</button></div>
+ <div id="ap"></div>
+ <div id="po" hidden>
+  <h2>নতুন লেখা</h2><div class="c"><input id="pt" placeholder="শিরোনাম"><textarea id="pb" rows="5" placeholder="লেখা"></textarea><button id="padd">প্রকাশ করুন</button></div>
+  <h2>প্রকাশিত লেখা</h2><div id="pl"></div>
+ </div>
+ <div id="ch" hidden><h2>চেম্বারের তথ্য</h2><div class="c" id="cf"></div></div>
+</div></div>
+<script>
+let KEY=sessionStorage.getItem("k")||"";
+const $=i=>document.getElementById(i);
+function el(t,x,c){const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+async function api(m,u,b){const r=await fetch("/api/admin/"+u,{method:m,headers:{"Content-Type":"application/json","x-admin-key":KEY},body:b?JSON.stringify(b):undefined});
+ if(r.status===401){sessionStorage.removeItem("k");location.reload();throw 0}
+ if(!r.ok)throw new Error((await r.json().catch(()=>({}))).error||"ত্রুটি");return r.json()}
+async function start(){try{await api("GET","appointments");$("login").hidden=true;$("app").hidden=false;loadAp();loadPo();loadCh()}catch(e){$("err").textContent="পাসওয়ার্ড ভুল"}}
+$("go").onclick=()=>{KEY=$("pw").value;sessionStorage.setItem("k",KEY);start()};
+if(KEY)start();
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x===b));["ap","po","ch"].forEach(t=>$(t).hidden=t!==b.dataset.t)});
+async function loadAp(){const l=await api("GET","appointments"),box=$("ap");box.textContent="";
+ if(!l.length)box.append(el("p","এখনো কোনো অ্যাপয়েন্টমেন্ট নেই।"));
+ l.forEach(a=>{const c=el("div",null,"c");c.append(el("b",a.name+" ("+a.status+")"),el("div","ফোন: "+a.phone+" | তারিখ: "+a.date),el("div",a.problem||"-"),el("small","পাঠানো: "+new Date(a.createdAt).toLocaleString("bn-BD")),el("br"));
+  const s=el("select");["নতুন","নিশ্চিত","সম্পন্ন","বাতিল"].forEach(o=>{const op=el("option",o);op.value=o;if(o===a.status)op.selected=true;s.append(op)});
+  s.onchange=async()=>{await api("PATCH","appointments/"+a.id,{status:s.value});loadAp()};
+  const call=el("a","কল করুন");call.href="tel:"+a.phone;call.style.marginRight="12px";
+  const d=el("button","মুছুন","d");d.onclick=async()=>{if(confirm("মুছে ফেলবেন?")){await api("DELETE","appointments/"+a.id);loadAp()}};
+  c.append(s,call,d);box.append(c)})}
+async function loadPo(){const l=await (await fetch("/api/posts")).json(),box=$("pl");box.textContent="";
+ l.forEach(p=>{const c=el("div",null,"c");c.append(el("b",p.title),el("p",p.body));const d=el("button","মুছুন","d");d.onclick=async()=>{if(confirm("মুছে ফেলবেন?")){await api("DELETE","posts/"+p.id);loadPo()}};c.append(d);box.append(c)})}
+$("padd").onclick=async()=>{try{await api("POST","posts",{title:$("pt").value,body:$("pb").value});$("pt").value=$("pb").value="";loadPo()}catch(e){alert(e.message)}};
+async function loadCh(){const c=await (await fetch("/api/chamber")).json(),box=$("cf");box.textContent="";
+ const F=[["place","স্থান"],["days","দিন"],["time","সময়"],["fee","নতুন রোগীর ভিজিট"],["followup","ফলো-আপ"]],inp={};
+ F.forEach(([k,n])=>{const l=el("label",n);const i=el("input");i.value=c[k]||"";inp[k]=i;l.append(i);box.append(l)});
+ const b=el("button","সংরক্ষণ করুন");b.onclick=async()=>{const o={};F.forEach(([k])=>o[k]=inp[k].value);await api("PUT","chamber",o);alert("সংরক্ষণ হয়েছে")};box.append(b)}
+</script></body></html>

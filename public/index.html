@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Abu Kahar Siddiq</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Noto+Serif+Bengali:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F7FA;--card:#fff;--ink:#0F1B2D;--mute:#5B6B80;--navy:#12305A;--gold:#D9A62B;--line:#D5DCE6;--on-navy:#fff;--tint1:#E3EEFB;--tint2:#DDF3EF;--tint3:#FBF3DC;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1626;--card:#13233A;--ink:#EAF0F8;--mute:#9DB0C7;--navy:#1B4177;--line:#26405F;--tint1:#10264A;--tint2:#0F3A3A;--tint3:#2A2712}}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.75 'Hind Siliguri',system-ui,sans-serif}
+h1,h2,h3{font-family:'Noto Serif Bengali',Georgia,serif;line-height:1.3;margin:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.stitch{border:0;border-top:3px dashed var(--gold);margin:0;opacity:.8}
+h2{font-size:clamp(24px,4vw,32px);margin-bottom:22px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px;flex-wrap:wrap}
+nav b{font-family:'Noto Serif Bengali',serif}
+nav div a{text-decoration:none;margin-left:16px;color:var(--mute);font-size:15px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:28px 0 56px}
+.hero h1{font-size:clamp(32px,6vw,54px)}
+.hero .en{font-family:'Noto Serif Bengali',Georgia,serif;font-size:clamp(18px,2.6vw,22px);color:var(--mute);margin:6px 0 18px}
+.role{font-size:19px;font-weight:600;color:var(--navy)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .role{color:var(--gold)}}
+.hero p{max-width:34em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;border:2px solid var(--navy);cursor:pointer;font:600 16px 'Hind Siliguri',sans-serif}
+.btn.p{background:var(--navy);color:var(--on-navy)}
+.btn.g{background:#1FA855;border-color:#1FA855;color:#fff}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
+.photo{position:relative;max-width:340px;justify-self:center;width:100%}
+.photo::before{content:"";position:absolute;inset:-12px -12px 12px 12px;border:3px dashed var(--gold);border-radius:999px 999px 24px 24px}
+.photo img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:999px 999px 24px 24px;background:var(--navy)}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px dashed var(--gold)}
+.tl li{position:relative;margin-bottom:26px}
+.tl li::before{content:"";position:absolute;left:-31px;top:10px;width:13px;height:13px;border-radius:50%;background:var(--gold)}
+.tl small{color:var(--mute);display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden}
+.tbl td{padding:12px 18px;border-bottom:1px solid var(--line)}
+.tbl tr:last-child td{border:0}
+.tbl td:first-child{color:var(--mute);width:38%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+form{display:grid;gap:14px}
+label{font-weight:500;font-size:15px}
+input,textarea{width:100%;padding:12px 14px;margin-top:4px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
+.msg{min-height:1.5em;font-weight:500}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--mute)}
+footer{background:radial-gradient(circle at 92% 0,rgba(242,193,78,.14),transparent 40%),radial-gradient(circle at 0 100%,rgba(94,234,212,.1),transparent 40%),#0B2145;color:#fff;padding:44px 0 0;font-size:15px;border-top:6px solid var(--gold)}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px;padding-bottom:28px}
+footer h4{font-family:'Noto Serif Bengali',serif;margin:0 0 10px;color:#F2C14E;font-size:17px}
+footer a{color:#fff;text-decoration:none}
+.fl a{display:block;padding:2px 0}
+.soc{display:flex;flex-wrap:wrap;gap:8px}
+.soc a{padding:5px 14px;border-radius:999px;font-weight:600;background:var(--c)}
+.dev{background:#07162E;padding:14px 0;font-size:14px;color:#B9C6DA}
+.dev a{color:#F2C14E}
+.dev .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dev .gtxt{font-size:19px}
+.av{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid #F2C14E;box-shadow:0 0 0 4px rgba(242,193,78,.22);background:#fff;flex:none}
+.top{background:radial-gradient(circle at 85% 18%,color-mix(in srgb,#7C3AED 15%,transparent),transparent 40%),radial-gradient(circle at 4% 92%,color-mix(in srgb,#D9A62B 24%,transparent),transparent 36%),linear-gradient(135deg,var(--tint1),var(--tint2))}
+.alt{background:radial-gradient(circle at 12% 18%,color-mix(in srgb,#E11D48 11%,transparent),transparent 36%),radial-gradient(circle at 88% 82%,color-mix(in srgb,#2563EB 13%,transparent),transparent 38%),var(--tint3)}
+#services{background:radial-gradient(circle at 6% 8%,color-mix(in srgb,#2563EB 15%,transparent),transparent 38%),radial-gradient(circle at 94% 90%,color-mix(in srgb,#E11D48 12%,transparent),transparent 36%),radial-gradient(circle,color-mix(in srgb,var(--navy) 18%,transparent) 1.3px,transparent 1.6px) 0 0/22px 22px}
+#about{background:radial-gradient(circle at 92% 0,color-mix(in srgb,#7C3AED 15%,transparent),transparent 40%),radial-gradient(circle at 0 100%,color-mix(in srgb,#0E9F8E 17%,transparent),transparent 40%),repeating-linear-gradient(135deg,transparent 0 26px,color-mix(in srgb,var(--gold) 14%,transparent) 26px 27px)}
+#blogWrap section{background:linear-gradient(180deg,transparent,color-mix(in srgb,#0E9F8E 14%,transparent)),radial-gradient(circle,color-mix(in srgb,var(--gold) 30%,transparent) 1.3px,transparent 1.6px) 0 0/26px 26px}
+.two>div{background:color-mix(in srgb,var(--card) 72%,transparent);border:1px solid var(--line);border-radius:20px;padding:24px}
+.pill{padding:4px 14px;box-shadow:0 2px 8px rgba(18,48,90,.25)}
+.gtxt{background:linear-gradient(90deg,#F2C14E,#FF7AA8,#5EEAD4,#8AA8FF,#F2C14E) 0 0/200% 100% repeat-x;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-weight:700;animation:flow 5s linear infinite}
+@keyframes flow{to{background-position:200% 0}}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.pill{padding:3px 12px;border-radius:999px;font-size:14px;font-weight:600;color:#fff;background:var(--c)}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;padding:0 0 36px}
+.glance div{background:var(--card);border-left:5px solid var(--c);border-radius:12px;padding:8px 14px;line-height:1.45}
+.glance small{display:block;color:var(--mute)}
+.svc{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:16px;padding:18px 20px}
+.svc h3{font-size:19px;margin-bottom:12px;color:var(--c)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:15px;padding:2px 12px;border-radius:999px;background:color-mix(in srgb,var(--c) 14%,transparent);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.note{color:var(--mute);font-size:15px;margin:18px 0 0}
+@media(max-width:760px){.hero,.two,.fg{grid-template-columns:1fr}.photo{order:-1;max-width:260px;margin-top:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gtxt{animation:none}}
+
+img,canvas,svg{max-width:100%}
+footer,.dev{overflow-wrap:anywhere}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.bar nav{padding:8px 0}
+.links{display:flex;gap:2px;flex-wrap:wrap;align-items:center}
+.links a{margin-left:0;padding:8px 14px;border-radius:999px;transition:background .2s,color .2s}
+.links a:hover{background:var(--tint1);color:var(--ink)}
+.links a.on{background:var(--navy);color:#fff}
+.mb{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:70;background:linear-gradient(90deg,#2563EB,#0E9F8E,#D9A62B,#E11D48)}
+.top{position:relative;overflow:hidden}
+.top .wrap{position:relative;z-index:1}
+#ecg{position:absolute;left:0;bottom:0;width:100%;height:55%;opacity:.4;pointer-events:none}
+.typ{margin-top:10px;font-weight:600;min-height:1.75em}
+.cur{display:inline-block;width:2px;height:1.1em;background:var(--gold);margin-left:3px;vertical-align:-3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+.svc,.glance div,.sc,.btn,.pill,.chips span{transition:transform .25s,box-shadow .25s,background .25s,color .25s}
+.svc:hover{transform:translateY(-5px);box-shadow:0 12px 30px color-mix(in srgb,var(--c) 38%,transparent)}
+.glance div:hover{transform:translateY(-3px);box-shadow:0 8px 22px color-mix(in srgb,var(--c) 35%,transparent)}
+.chips span:hover{background:var(--c);color:#fff;transform:translateY(-2px)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(18,48,90,.3)}
+.pill:hover{transform:scale(1.07)}
+.photo img{transition:transform .4s,box-shadow .4s}
+.photo:hover img{transform:scale(1.03);box-shadow:0 16px 44px rgba(37,99,235,.38)}
+#connect{background:radial-gradient(circle at 10% 20%,color-mix(in srgb,#1877F2 14%,transparent),transparent 40%),radial-gradient(circle at 90% 80%,color-mix(in srgb,#C13584 14%,transparent),transparent 40%),radial-gradient(circle,color-mix(in srgb,var(--gold) 28%,transparent) 1.3px,transparent 1.6px) 0 0/24px 24px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.sc{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;text-decoration:none;color:#fff;background:var(--g,linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 60%,#000)))}
+.sc:hover{transform:translateY(-5px);box-shadow:0 14px 30px color-mix(in srgb,var(--c) 45%,transparent)}
+.ic{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;flex:none}
+.ic svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sc b{display:block;line-height:1.3}.sc small{display:block;opacity:.92;font-size:14px}
+#up{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:0;background:var(--navy);color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s;z-index:55;box-shadow:0 6px 18px rgba(18,48,90,.35)}
+#up.show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:900px){.fg{grid-template-columns:1fr 1fr}.hero{gap:28px}}
+@media(max-width:760px){
+body{font-size:16px}
+.mb{display:block}
+.links{display:none;flex-direction:column;align-items:stretch;width:100%;padding:6px 0 10px}
+.links.open{display:flex}
+.links a{padding:12px 14px}
+section{padding:40px 0}
+.hero{padding:12px 0 32px}
+.btns .btn{flex:1 1 100%;text-align:center}
+.two>div{padding:18px}
+.tbl td{display:block;width:100%!important;padding:4px 16px}
+.tbl td:first-child{padding-top:12px;font-size:14px;border-bottom:0}
+.glance{grid-template-columns:1fr 1fr}
+.fg{grid-template-columns:1fr}
+.dev .wrap{justify-content:center;text-align:center}
+#ecg{height:40%}
+}
+@media(max-width:380px){.glance{grid-template-columns:1fr}.hero h1{font-size:30px}.sgrid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.cur{animation:none}.js .rv{opacity:1!important;transform:none!important;transition:none}.svc:hover,.sc:hover,.btn:hover,.pill:hover,.glance div:hover,.photo:hover img{transform:none}}
+</style>
+<script>document.documentElement.className+=" js"</script>
+</head>
+<body>
+<div id="prog"></div>
+<div class="bar"><div class="wrap"><nav><b id="navName"></b><button class="mb" id="mb" aria-label="মেনু" aria-expanded="false">☰</button><div class="links" id="links"><a href="#services">সেবা</a><a href="#about">পরিচিতি</a><a href="#chamber">চেম্বার</a><a href="#book">অ্যাপয়েন্টমেন্ট</a><a href="#connect">যোগাযোগ</a></div></nav></div></div>
+<div class="top"><canvas id="ecg" aria-hidden="true"></canvas><div class="wrap">
+<header class="hero">
+  <div>
+    <h1 id="name"></h1>
+    <div class="en" id="nameEn"></div>
+    <div class="role" id="role"></div>
+    <div class="pills" id="deg"></div>
+    <p id="place"></p>
+    <p id="tag"></p>
+    <div class="typ">চিকিৎসা সেবা: <span id="typ"></span><i class="cur"></i></div>
+    <div class="btns">
+      <a class="btn p" href="#book">অ্যাপয়েন্টমেন্ট নিন</a>
+      <a class="btn g" id="wa" target="_blank" rel="noopener">হোয়াটসঅ্যাপ করুন</a>
+      <a class="btn o" id="call">কল করুন</a>
+    </div>
+  </div>
+  <div class="photo"><img src="doctor.jpg" alt="ডা. আবু কাহার সিদ্দিক, সার্জারি বিভাগ"></div>
+</header>
+<div class="glance" id="glance"></div>
+</div></div>
+<hr class="stitch">
+
+<section id="services"><div class="wrap"><h2>চিকিৎসা সেবাসমূহ</h2><div class="grid" id="svc"></div><p class="note">জরুরি অবস্থায় (তীব্র ব্যথা, শ্বাসকষ্ট, বুকব্যথা, দুর্ঘটনা) দেরি না করে সরাসরি হাসপাতালের ইমার্জেন্সিতে যান।</p></div></section>
+<hr class="stitch">
+
+<section id="about"><div class="wrap two">
+  <div><h2>পরিচিতি</h2><p id="about1"></p><p id="about2"></p></div>
+  <div><h2>শিক্ষা ও কর্মজীবন</h2>
+    <ul class="tl" id="tl"></ul></div>
+</div></section>
+<hr class="stitch">
+
+<section id="chamber" class="alt"><div class="wrap two">
+  <div><h2>চেম্বার ও সময়</h2><table class="tbl" id="ch"></table></div>
+  <div id="book"><h2>অ্যাপয়েন্টমেন্ট</h2>
+    <form id="f" novalidate>
+      <label>রোগীর নাম<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>মোবাইল নম্বর<input name="phone" required inputmode="tel" placeholder="01XXXXXXXXX" autocomplete="tel"></label>
+      <label>পছন্দের তারিখ<input type="date" name="date" required></label>
+      <label>সমস্যার সংক্ষিপ্ত বিবরণ<textarea name="problem" rows="3" maxlength="500"></textarea></label>
+      <button class="btn p" type="submit">অ্যাপয়েন্টমেন্ট পাঠান</button>
+      <div class="msg" id="msg" role="status"></div>
+    </form>
+  </div>
+</div></section>
+
+<div id="blogWrap" hidden><hr class="stitch"><section><div class="wrap"><h2>স্বাস্থ্য পরামর্শ</h2><div id="posts"></div></div></section></div>
+
+<hr class="stitch">
+<section id="connect"><div class="wrap"><h2>যোগাযোগ করুন</h2><div class="sgrid" id="sgrid"></div></div></section>
+
+<footer><div class="wrap"><div class="fg">
+<div><h4 id="fN"></h4><div id="fR"></div></div>
+<div class="fl"><h4>দ্রুত লিংক</h4><a href="#services">চিকিৎসা সেবা</a><a href="#about">পরিচিতি</a><a href="#chamber">চেম্বার ও সময়</a><a href="#book">অ্যাপয়েন্টমেন্ট</a></div>
+<div><h4>যোগাযোগ</h4><div id="fC"></div><div class="soc" id="soc" style="margin-top:12px"></div></div>
+</div></div><div class="dev"><div class="wrap" id="dev"></div></div></footer>
+
+<button id="up" aria-label="উপরে যান">↑</button>
+<script>
+/* ===== এই অংশে আপনার সব তথ্য বদলাতে পারবেন ===== */
+const DOCTOR={
+  name:"ডা. মো. আবু কাহার সিদ্দিক", nameEn:"Dr. Md. Abu Kahar Siddiq",
+  degrees:["MBBS (RU)","FCPS (অর্থোপেডিক্স ও ট্রমাটোলজী) FP","CCH (হাইপারটেনশন)","PGT (মেডিসিন)","CMU (আল্ট্রা)"],
+  role:"রেজিস্ট্রার, সার্জারি বিভাগ",
+  place:"TMSS Medical College ও Rafatullah Community Hospital, বগুড়া",
+  tag:"সঠিক পরামর্শ, যত্নশীল চিকিৎসা। অস্ত্রোপচারের আগে ও পরে রোগীর পাশে থাকাই আমার অঙ্গীকার।",
+  phone:"01738347572", whatsapp:"01521530121", experience:"5 বছরের",
+  about1:"আমি ডা. মো. আবু কাহার সিদ্দিক। MBBS (RU), FCPS (অর্থোপেডিক্স ও ট্রমাটোলজী) FP, CCH (হাইপারটেনশন), PGT (মেডিসিন) ও CMU (আল্ট্রা) সম্পন্ন করেছি। বর্তমানে TMSS Medical College ও Rafatullah Community Hospital, বগুড়ায় সার্জারি বিভাগে রেজিস্ট্রার হিসেবে কর্মরত।",
+  about2:"এর আগে একই হাসপাতালে সহকারী রেজিস্ট্রার (সার্জারি) এবং মেডিসিন, রেসপিরেটরি মেডিসিন (কোভিড-১৯ ইউনিট), ইউরোলজি (কিডনি সার্জারি) ও জরুরি বিভাগে মেডিকেল অফিসার হিসেবে কাজ করেছি। 5 বছরের অভিজ্ঞতায় রোগীকে রোগ ও চিকিৎসার ধাপ সহজ ভাষায় বুঝিয়ে বলতে চেষ্টা করি।",
+  timeline:[
+    ["রেজিস্ট্রার, সার্জারি বিভাগ","TMSS Medical College ও Rafatullah Community Hospital, বগুড়া (বর্তমান)"],
+    ["সহকারী রেজিস্ট্রার, সার্জারি বিভাগ","TMC ও RCH, বগুড়া (প্রাক্তন)"],
+    ["মেডিকেল অফিসার","মেডিসিন ও রেসপিরেটরি মেডিসিন (কোভিড-১৯ ইউনিট), ইউরোলজি (কিডনি সার্জারি) ও জরুরি বিভাগ (প্রাক্তন)"],
+    ["ডিগ্রি ও প্রশিক্ষণ","MBBS (RU), FCPS (অর্থোপেডিক্স ও ট্রমাটোলজী) FP, CCH (হাইপারটেনশন), PGT (মেডিসিন), CMU (আল্ট্রা)"]
+  ],
+  services:[
+    ["হাড়, জোড়া ও ব্যথা","blue",["বাতব্যথা","কোমরব্যথা","হাড়ক্ষয়","হাড় ভাঙা","আঘাতজনিত ব্যথা","হাত-পায়ের শক্তি হ্রাস"]],
+    ["শ্বাস, হৃদ ও মেডিসিন","teal",["হাঁপানি","শ্বাসকষ্ট","উচ্চরক্তচাপ","ডায়াবেটিস","বুকব্যথা","রক্তে চর্বি জমা"]],
+    ["ইউরোলজি ও পুরুষ স্বাস্থ্য","violet",["কিডনি","প্রোস্টেট","মূত্রথলি","অণ্ডকোষ","পুরুষ জননতন্ত্র","যৌন সমস্যা"]],
+    ["সাধারণ রোগ ও চর্ম","amber",["অ্যালার্জি","চর্ম ও যৌনরোগ","মাথাব্যথা","মাথা ঘোরা","শারীরিক-মানসিক অবসাদ"]],
+    ["জরুরি ও সংক্রমণ","rose",["করোনা (কোভিড-১৯)","ডেঙ্গু","যেকোনো জরুরি রোগ"]]
+  ]
+};
+// সোশ্যাল মিডিয়া: লিংক বসালে ফুটারে আইকন দেখাবে, ফাঁকা থাকলে দেখাবে না
+const SOCIAL={facebook:"https://www.facebook.com/abu.kahar1",messenger:"",youtube:"",instagram:"",linkedin:""};
+// ওয়েবসাইট নির্মাতার তথ্য (ফুটারে)
+const DEV={name:"Md. RaBbi HaSan",role:"IT Professional | Full Stack Developer | Computer Operator",phone:"01796525674",email:"r.hasan.com.bd@gmail.com"};
+// চেম্বারের তথ্য অ্যাডমিন প্যানেল থেকে বদলালে সার্ভার থেকে আসবে। নিচেরগুলো নমুনা, নিজের তথ্য দিন।
+let CHAMBER={place:"Rafatullah Community Hospital, বগুড়া",days:"শনি – বৃহস্পতিবার",time:"বিকাল ৪টা – রাত ৮টা",fee:"৫০০ টাকা",followup:"১ মাসের মধ্যে ২৫০ টাকা"};
+const SAMPLE_POSTS=[
+ {title:"অপারেশনের আগে যা জানা দরকার",body:"চলমান ওষুধ, অ্যালার্জি ও আগের রোগের কথা ডাক্তারকে জানান। খাওয়া বন্ধ রাখার সময় ডাক্তারের নির্দেশ অনুযায়ী মানুন। সঙ্গে আগের রিপোর্টগুলো নিয়ে আসুন।"},
+ {title:"পেটে ব্যথা কখন জরুরি",body:"নাভির আশপাশে শুরু হয়ে ডান দিকের নিচে সরে যাওয়া ব্যথা, সঙ্গে বমি বা জ্বর থাকলে দেরি না করে হাসপাতালে যোগাযোগ করুন। নিজে নিজে ব্যথানাশক খাবেন না।"}
+];
+/* ===== তথ্য শেষ ===== */
+
+const $=id=>document.getElementById(id),D=DOCTOR,bn=n=>String(n);
+document.title=D.name+" | "+D.role;
+$("navName").textContent=D.name;$("name").textContent=D.name;$("nameEn").textContent=D.nameEn;
+$("role").textContent=D.role;$("place").textContent=D.place+"। "+D.experience+" অভিজ্ঞতা।";$("tag").textContent=D.tag;
+$("about1").textContent=D.about1;$("about2").textContent=D.about2;
+$("wa").href="https://wa.me/88"+D.whatsapp+"?text="+encodeURIComponent("আসসালামু আলাইকুম ডাক্তার, অ্যাপয়েন্টমেন্ট নিতে চাই।");
+$("call").href="tel:+88"+D.phone;$("call").textContent="কল: "+D.phone;
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+D.timeline.forEach(([a,b])=>{const li=el("li");li.append(el("b",0,a),el("small",0,b));$("tl").append(li)});
+const CL={blue:"#2563EB",teal:"#0E9F8E",violet:"#7C3AED",amber:"#B07400",rose:"#E11D48"};
+D.services.forEach(([t,c,items])=>{const d=el("div","svc");d.style.setProperty("--c",CL[c]);d.append(el("h3",0,t));const w=el("div","chips");items.forEach(i=>w.append(el("span",0,i)));d.append(w);$("svc").append(d)});
+const PG=[["#12305A","#2563EB"],["#0F766E","#0891B2"],["#6D28D9","#C026D3"],["#BE123C","#C2410C"],["#15803D","#0F766E"]];
+D.degrees.forEach((d,i)=>{const p=el("span","pill",d);p.style.background="linear-gradient(135deg,"+PG[i%5][0]+","+PG[i%5][1]+")";$("deg").append(p)});
+[["অভিজ্ঞতা","5 বছর","#2563EB"],["বর্তমান পদ","সার্জারি রেজিস্ট্রার","#0E9F8E"],["বিশেষ ডিগ্রি","FCPS (অর্থোপেডিক্স)","#7C3AED"],["কর্মস্থল","বগুড়া","#E11D48"]].forEach(([a,b,c])=>{const g=el("div");g.style.setProperty("--c",c);g.append(el("small",0,a),el("b",0,b));$("glance").append(g)});
+function drawChamber(){const t=$("ch");t.textContent="";
+ [["স্থান",CHAMBER.place],["দিন",CHAMBER.days],["সময়",CHAMBER.time],["নতুন রোগীর ভিজিট",CHAMBER.fee],["ফলো-আপ",CHAMBER.followup],["ফোন",D.phone]].forEach(([a,b])=>{if(!b)return;const r=el("tr");r.append(el("td",0,a),el("td",0,b));t.append(r)})}
+function drawPosts(list){if(!list.length)return;$("blogWrap").hidden=false;list.forEach(p=>{const d=el("details");d.append(el("summary",0,p.title),el("p",0,p.body));$("posts").append(d)})}
+drawChamber();
+fetch("/api/chamber").then(r=>r.ok?r.json():Promise.reject()).then(c=>{if(c&&c.place){CHAMBER=c;drawChamber()}}).catch(()=>{});
+fetch("/api/posts").then(r=>r.ok?r.json():Promise.reject()).then(drawPosts).catch(()=>drawPosts(SAMPLE_POSTS));
+
+const f=$("f"),msg=$("msg");f.date.min=new Date().toISOString().slice(0,10);
+f.addEventListener("submit",async e=>{e.preventDefault();
+ const v=Object.fromEntries(new FormData(f));
+ if(!v.name.trim()||!/^01\d{9}$/.test(v.phone.trim())||!v.date){msg.textContent="নাম, ১১ digit-এর মোবাইল নম্বর (01XXXXXXXXX) ও তারিখ দিন।";return}
+ msg.textContent="পাঠানো হচ্ছে…";
+ try{const r=await fetch("/api/appointments",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(v)});
+  if(!r.ok)throw 0;msg.textContent="অ্যাপয়েন্টমেন্ট পাঠানো হয়েছে। শীঘ্রই ফোনে নিশ্চিত করা হবে।";f.reset()}
+ catch{const t=`অ্যাপয়েন্টমেন্ট\nনাম: ${v.name}\nফোন: ${v.phone}\nতারিখ: ${v.date}\nসমস্যা: ${v.problem||"-"}`;
+  msg.textContent="সার্ভারে পাঠানো যায়নি। হোয়াটসঅ্যাপে পাঠানো হচ্ছে…";
+  window.open("https://wa.me/88"+D.whatsapp+"?text="+encodeURIComponent(t),"_blank")}
+});
+$("fN").textContent=D.name;$("fR").textContent=D.role+", "+D.place;
+[["ফোন",D.phone,"tel:+88"+D.phone],["হোয়াটসঅ্যাপ",D.whatsapp,"https://wa.me/88"+D.whatsapp]].forEach(([a,b,u])=>{const r=el("div"),l=el("a",0,b);l.href=u;r.append(a+": ",l);$("fC").append(r)});
+const SB=[["WhatsApp","#1FA855","https://wa.me/88"+D.whatsapp],["Facebook","#1877F2",SOCIAL.facebook],["Messenger","#0A7CFF",SOCIAL.messenger],["YouTube","#D62828",SOCIAL.youtube],["Instagram","#C13584",SOCIAL.instagram],["LinkedIn","#0A66C2",SOCIAL.linkedin]];
+SB.forEach(([n,c,u])=>{if(!u)return;const a=el("a",0,n);a.href=u;a.target="_blank";a.rel="noopener";a.style.setProperty("--c",c);$("soc").append(a)});
+const av=el("img","av");av.src="rabbi.jpg";av.alt=DEV.name;
+const nm=el("span","gtxt",DEV.name),ph=el("a",0,DEV.phone);ph.href="tel:+88"+DEV.phone;const ml=el("a",0,DEV.email);ml.href="mailto:"+DEV.email;
+const tx=el("div");tx.append("© "+new Date().getFullYear()+" "+D.name+"। ওয়েবসাইট তৈরি: ",nm,", "+DEV.role+" | ",ph," | ",ml);
+$("dev").append(av,tx);
+
+/* ===== সোশ্যাল সেকশন ===== */
+const IC={facebook:'<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',instagram:'<rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/>',whatsapp:'<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>',phone:'<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>'};
+[["facebook","Facebook","পেজে যান",SOCIAL.facebook,"#1877F2"],["instagram","Instagram","প্রোফাইলে যান",SOCIAL.instagram,"#C13584","linear-gradient(135deg,#F58529,#DD2A7B,#8134AF)"],["whatsapp","WhatsApp",D.whatsapp,"https://wa.me/88"+D.whatsapp,"#1FA855"],["phone","ফোন",D.phone,"tel:+88"+D.phone,"#12305A"]].forEach(([k,n,s,u,c,g])=>{
+ if(!u)return;const a=el("a","sc");a.href=u;if(/^http/.test(u)){a.target="_blank";a.rel="noopener"}
+ a.style.setProperty("--c",c);if(g)a.style.setProperty("--g",g);
+ const ic=el("span","ic");ic.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[k]+'</svg>';
+ const t=el("div");t.append(el("b",0,n),el("small",0,s));a.append(ic,t);$("sgrid").append(a)});
+
+/* ===== ইফেক্ট ===== */
+const RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+// মেনু
+$("mb").onclick=()=>{const o=$("links").classList.toggle("open");$("mb").setAttribute("aria-expanded",o);$("mb").textContent=o?"✕":"☰"};
+$("links").addEventListener("click",e=>{if(e.target.tagName==="A"){$("links").classList.remove("open");$("mb").textContent="☰";$("mb").setAttribute("aria-expanded","false")}});
+if("IntersectionObserver" in window){
+ const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll(".links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+ ["services","about","chamber","connect"].forEach(i=>so.observe($(i)));
+ if(!RM){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add("in");setTimeout(()=>{t.classList.remove("rv","in");t.style.transitionDelay=""},1000);io.unobserve(t)}}),{threshold:.12});
+  document.querySelectorAll(".svc,.tl li,.two>div,.sc,.fg>div").forEach((e,i)=>{e.classList.add("rv");e.style.transitionDelay=(i%4)*70+"ms";io.observe(e)})}
+}
+// স্ক্রল বার ও উপরে যাওয়ার বাটন
+const prog=$("prog"),up=$("up");
+addEventListener("scroll",()=>{const m=document.documentElement.scrollHeight-innerHeight;prog.style.width=(m>0?scrollY/m*100:0)+"%";up.classList.toggle("show",scrollY>600)},{passive:true});
+up.onclick=()=>scrollTo({top:0,behavior:RM?"auto":"smooth"});
+// টাইপিং ইফেক্ট
+const G=s=>window.Intl&&Intl.Segmenter?[...new Intl.Segmenter("bn",{granularity:"grapheme"}).segment(s)].map(x=>x.segment):[...s];
+const W=["সার্জারি","হাড় ও ট্রমা","মেডিসিন","ইউরোলজি","জরুরি চিকিৎসা"].map(G),T=$("typ");
+if(RM)T.textContent=W.map(w=>w.join("")).join(" · ");
+else{let w=0,i=0,del=false;(function tick(){const s=W[w];i+=del?-1:1;T.textContent=s.slice(0,i).join("");let d=del?45:95;
+ if(!del&&i===s.length){del=true;d=1400}else if(del&&i===0){del=false;w=(w+1)%W.length;d=350}setTimeout(tick,d)})()}
+// সংখ্যা গোনা
+(()=>{const b=document.querySelector("#glance div:first-child b");if(!b||RM)return;const m=b.textContent.match(/^(\d+)(.*)$/);if(!m)return;let s=null;
+ const f=ts=>{s=s||ts;const k=Math.min(1,(ts-s)/1000);b.textContent=Math.round(+m[1]*k)+m[2];if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})();
+// হার্টবিট (ECG) ক্যানভাস
+(()=>{const c=$("ecg"),x=c.getContext("2d");let w=0,h=0,t=0;
+ const size=()=>{const r=c.getBoundingClientRect(),d=devicePixelRatio||1;w=c.width=r.width*d;h=c.height=r.height*d};
+ const g=(p,m,s,a)=>a*Math.exp(-((p-m)**2)/(2*s*s));
+ const wave=p=>{p=((p%1)+1)%1;return g(p,.18,.025,.15)-g(p,.38,.006,.12)+g(p,.4,.007,1)-g(p,.43,.007,.3)+g(p,.62,.04,.25)};
+ const draw=()=>{x.clearRect(0,0,w,h);x.lineWidth=2*(devicePixelRatio||1);x.lineJoin="round";x.strokeStyle="#0E9F8E";x.beginPath();
+  const n=Math.max(2,Math.floor(w/3));for(let i=0;i<=n;i++){const px=i/n,y=h*.7-wave(px*(w>900?4:2.5)-t)*h*.55;i?x.lineTo(px*w,y):x.moveTo(px*w,y)}x.stroke()};
+ size();addEventListener("resize",()=>{size();draw()});draw();
+ if(!RM)(function loop(){if(!document.hidden){t+=.006;draw()}requestAnimationFrame(loop)})()})();
+</script>
+</body>
+</html>
