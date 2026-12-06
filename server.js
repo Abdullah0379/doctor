@@ -39,7 +39,21 @@ const id = () => crypto.randomBytes(6).toString('hex');
 
 // Middleware
 app.use(express.json({ limit: '50kb' }));
-app.use(express.static(path.join(__dirname, 'public')));
+const publicFiles = new Set([
+  '/index.html',
+  '/admin.html',
+  '/doctor.jpg',
+  '/rabbi.jpg'
+]);
+
+app.use((req, res, next) => {
+  if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+
+  const requestPath = req.path === '/' ? '/index.html' : req.path;
+  if (!publicFiles.has(requestPath)) return next();
+
+  res.sendFile(path.join(__dirname, requestPath.slice(1)));
+});
 
 // Admin Authentication
 function auth(req, res, next) {
